@@ -91,6 +91,18 @@ export const menuRoutes = [
           noCache: false,
           link: null
         }
+      },
+      {
+        name: 'CommonControls',
+        path: 'common-controls',
+        hidden: false,
+        component: 'cesium/simple/common-controls/index',
+        meta: {
+          title: '常见控件',
+          icon: 'tool',
+          noCache: false,
+          link: null
+        }
       }
     ]
   },
